@@ -1,0 +1,20 @@
+# Never commit downloaded third-party APKs, decompiled outputs, build outputs, or signing keys
+apk/
+unpacked/
+decompiled/
+tools/
+pc/build/
+pc/switch_bt_adapter.ps1
+android/build/
+*.exe
+*.apk
+*.obj
+*.res
+*.pdb
+*.ilk
+*.keystore
+*.jks
+*.idsig
+*.log
+.DS_Store
+Thumbs.db
